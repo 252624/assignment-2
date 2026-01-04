@@ -33,4 +33,4 @@ public class Students extends Person{
     public String toString(){
         return getPosition() + ": " + getId() + "." + getName() + " " + getSurname() + " earns " + getPayment() + " tenge.";
     }
-}
+    k

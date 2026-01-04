@@ -1,5 +1,5 @@
 package people;
-
+k
 
 public class Employee extends Person{
     private double salary;
