@@ -17,10 +17,10 @@ public class Main {
         Scanner sc2 = new Scanner(file2);
 
         while(sc1.hasNext()) {
-            list.add(new Employee(sc1.next(), sc1.next(), sc1.next(), sc1.nextDouble()));
+            list.add(new Employee(sc1.next(), sc1.next(), sc1.next(), sc1.nextDouble(), sc1.nextInt()));
         }
         while(sc2.hasNext()) {
-            list.add(new Students(sc2.next(), sc2.next(), sc2.nextDouble()));
+            list.add(new Students(sc2.next(), sc2.next(), sc2.nextDouble(), sc2.nextInt()));
         }
 
         Collections.sort(list);

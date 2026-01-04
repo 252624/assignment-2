@@ -8,10 +8,11 @@ public abstract class Person implements Payable, Comparable<Person> {
     private int age;
     public Person(){ id = id_gen++; }
 
-    public Person(String name, String surname){
+    public Person(String name, String surname, int age){
         this();
         setName(name);
         setSurname(surname);
+        setAge(age);
     }
 
     public int getId(){
@@ -33,7 +34,12 @@ public abstract class Person implements Payable, Comparable<Person> {
     public void setSurname(String surname){
         this.surname = surname;
     }
-
+    public int getAge() {
+        return age;
+    }
+    public void setAge(int age) {
+        this.age=age;
+    }
     public abstract String getPosition();
 
     @Override
@@ -41,7 +47,7 @@ public abstract class Person implements Payable, Comparable<Person> {
 
     @Override
     public String toString(){
-        return getPosition() + id + ". " + name + " " + surname + " earns " + getPayment() + " tenge.";
+        return getPosition() + id + ". " + name + " " + surname + age + " earns " + getPayment() + " tenge.";
     }
 
     @Override

@@ -8,8 +8,8 @@ public class Employee extends Person{
     public Employee(){
         super();
     }
-    public Employee(String name, String surname, String position, double salary){
-        super(name, surname);
+    public Employee(String name, String surname, String position, double salary, int age){
+        super(name, surname, age);
         setPosition(position);
         setSalary(salary);
     }
@@ -28,6 +28,6 @@ public class Employee extends Person{
     }
     @Override
     public String toString(){
-        return getPosition() + ": " + getId() + "." + getName() + " " + getSurname() + " earns " + getPayment() + " tenge.";
+        return getPosition() + ": " + getId() + "." + getName() + " " + getSurname() + getAge() + " earns " + getPayment() + " tenge.";
     }
 }
